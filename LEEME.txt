@@ -1,0 +1,4 @@
+Compilado desde 23a746b el 2026-11-28 17:23 UTC
+versionCode=222
+versionName=0.3.0-alpha226
+novedades=alpha226: el motor se instala solo desde cero y Wine prepara bien su carpeta
