@@ -1,0 +1,4 @@
+Compilado desde 5d8aba3 el 2026-11-28 16:59 UTC
+versionCode=220
+versionName=0.3.0-alpha224
+novedades=alpha224: las apps de Linux del motor ya no van como root
