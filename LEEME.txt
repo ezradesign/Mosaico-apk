@@ -1,0 +1,4 @@
+Compilado desde 037918b el 2026-11-28 16:54 UTC
+versionCode=219
+versionName=0.3.0-alpha223
+novedades=alpha223: las apps de Linux del motor con su icono
