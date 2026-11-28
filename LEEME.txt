@@ -1,4 +1,4 @@
-Compilado desde ad54b8c el 2026-11-28 18:08 UTC
-versionCode=226
-versionName=0.3.0-alpha230
-novedades=alpha230: cierre con guardado y actualización de Mosaico Linux
+Compilado desde 2499515 el 2026-11-28 18:27 UTC
+versionCode=227
+versionName=0.3.0-alpha231
+novedades=alpha231: diagnóstico gráfico de Android y Mosaico Linux
