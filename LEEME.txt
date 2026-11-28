@@ -1,4 +1,4 @@
-Compilado desde 01d748c el 2026-11-28 17:41 UTC
-versionCode=225
-versionName=0.3.0-alpha229
-novedades=alpha229: Activación con la prueba de 14 días (sin bloquear nada aún)
+Compilado desde ad54b8c el 2026-11-28 18:08 UTC
+versionCode=226
+versionName=0.3.0-alpha230
+novedades=alpha230: cierre con guardado y actualización de Mosaico Linux
