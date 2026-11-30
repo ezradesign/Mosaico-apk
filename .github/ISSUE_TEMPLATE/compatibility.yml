@@ -1,0 +1,37 @@
+name: "Compatibilidad / Compatibility"
+description: "Comparte resultados de pruebas / Share test results"
+title: "[Compatibility] "
+body:
+  - type: markdown
+    attributes:
+      value: "Puedes escribir en español o inglés. / You can write in Spanish or English. No incluyas datos privados. / Do not include private data."
+  - type: input
+    attributes:
+      label: "Versión de Mosaico / Mosaico version"
+      description: "Ejemplo / Example: alpha231"
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: "Dispositivo y Android / Device and Android"
+      description: "Modelo, versión de Android y RAM si la conoces / Model, Android version and RAM if known"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: "Qué probaste / What you tested"
+      description: "Android, ventanas, Linux o Windows; incluye versiones si procede / Android, windows, Linux or Windows; include versions if relevant"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: "Resultados / Results"
+      description: "Funcionó, falló o funcionó parcialmente; indica condiciones / Worked, failed or partially worked; state conditions"
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: "Privacidad / Privacy"
+      options:
+        - label: "Entiendo que la incidencia es pública y no contiene datos personales, claves ni registros sensibles. / I understand this issue is public and contains no personal data, keys or sensitive logs."
+          required: true
