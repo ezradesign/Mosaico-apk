@@ -1,0 +1,5 @@
+# Comunidad Mosaico / Mosaico community
+
+ES: Comparte errores reproducibles, propuestas y resultados de compatibilidad mediante Issues. Comprueba primero si existe una incidencia similar. Las publicaciones son públicas: no incluyas datos personales, contraseñas, códigos ADB, claves de licencia ni registros o capturas sensibles. No publiques detalles de vulnerabilidades explotables; espera a que se establezca un canal privado de seguridad. Las recompensas Contributors son previstas y requieren validación individual; no se conceden por valoraciones positivas. Este repositorio distribuye APK; el código fuente continúa privado.
+
+EN: Share reproducible bugs, feature ideas and compatibility results through Issues. Search for duplicates first. Posts are public: do not include personal data, passwords, ADB codes, license keys or sensitive logs/screenshots. Do not publicly disclose exploitable vulnerabilities; wait for a private security reporting channel. Planned Contributors rewards require individual validation and are not granted for positive reviews. This repository distributes APKs; source code remains private.

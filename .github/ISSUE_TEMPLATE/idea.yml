@@ -1,0 +1,25 @@
+name: "Mejora / Feature idea"
+description: "Sugiere una funcionalidad / Suggest a feature"
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: "Puedes escribir en español o inglés. / You can write in Spanish or English. No incluyas datos privados. / Do not include private data."
+  - type: textarea
+    attributes:
+      label: "Necesidad / Need"
+      description: "¿Qué quieres conseguir? / What do you want to achieve?"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: "Propuesta / Proposal"
+      description: "Describe tu idea y un caso de uso / Describe the idea and a use case"
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: "Privacidad / Privacy"
+      options:
+        - label: "Entiendo que la incidencia es pública y no contiene datos personales, claves ni registros sensibles. / I understand this issue is public and contains no personal data, keys or sensitive logs."
+          required: true
