@@ -1,5 +1,7 @@
 # Mosaico
 
+> **Aviso (4-12-2026):** la versión publicada aquí (0.3.0-alpha231) es **experimental y antigua**: le faltan arreglos de seguridad posteriores y no es apta para uso diario. Las capacidades descritas abajo están en revisión. Espera a la próxima versión candidata.
+
 **Convierte tu tableta Android en un PC completo.** Mosaico es un entorno de escritorio de PC completo
 para tablets Android, al estilo de Windows 11: una capa de sistema con escritorio, barra de tareas, menú Inicio, ventanas de verdad que se
 mueven, se acoplan y se maximizan, Explorador de archivos, Administrador de tareas, Configuración y muchas
