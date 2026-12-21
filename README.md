@@ -1,142 +1,144 @@
 # Mosaico
 
-**Convierte tu tableta Android en un PC completo.**
+**English** · [Español](README.es.md)
 
-[![Última versión](https://img.shields.io/github/v/release/ezradesign/Mosaico-apk?include_prereleases&label=versi%C3%B3n)](../../releases)
-![Android 10 o superior](https://img.shields.io/badge/Android-10%2B-3DDC84)
-![Sin anuncios ni rastreo](https://img.shields.io/badge/sin%20anuncios-ni%20rastreo-0F5FC4)
-![Funciona sin conexión](https://img.shields.io/badge/funciona-sin%20conexi%C3%B3n-555)
+**Turn your Android tablet into a full PC.**
 
-Mosaico es un entorno de escritorio al estilo de Windows 11 que funciona encima de Android, sin sustituirlo.
-Tienes escritorio, barra de tareas, menú Inicio y ventanas de verdad, que se mueven, se acoplan y se maximizan.
-Trae Explorador de archivos, Administrador de tareas, Configuración y muchas apps propias. Las **apps de
-Android**, las **apps de Linux** y los **programas de Windows (.exe)** se abren a la vez, cada uno en su ventana
-y en la misma barra de tareas.
+[![Latest version](https://img.shields.io/github/v/release/ezradesign/Mosaico-apk?include_prereleases&label=version)](../../releases)
+![Android 10 or later](https://img.shields.io/badge/Android-10%2B-3DDC84)
+![No ads, no tracking](https://img.shields.io/badge/no%20ads-no%20tracking-0F5FC4)
+![Works offline](https://img.shields.io/badge/works-offline-555)
 
-Pensado para usarse con los dedos, aunque el teclado y el ratón también funcionan. No hace falta root ni un PC.
+Mosaico is a Windows 11-style desktop environment that runs on top of Android, without replacing it.
+You get a desktop, a taskbar, a Start menu and real windows that you can move, snap and maximize.
+It comes with a File Explorer, a Task Manager, Settings and many built-in apps. **Android apps**,
+**Linux apps** and **Windows programs (.exe)** all run at the same time, each in its own window and on the
+same taskbar.
 
-![Escritorio de Mosaico](capturas/escritorio.png)
+Designed for touch first, though a keyboard and mouse work too. No root and no PC needed.
 
-## Qué incluye
+![Mosaico desktop](capturas/escritorio.png)
 
-- **Escritorio y barra de tareas**: Inicio con búsqueda, bandeja, centro de notificaciones, calendario y
-  escritorios virtuales.
-- **Ventanas de verdad** para cualquier app de Android. Se mueven con el dedo, se ajustan a mitades y cuartos,
-  se maximizan y se minimizan. Puedes abrir varias ventanas de la misma app y verlas todas en la Vista de tareas.
-- **Configuración rápida**: Wi‑Fi, Bluetooth, modo avión, ahorro, luz nocturna y volumen por app.
-- **Apps propias**: Explorador (pestañas, carpetas de red, zip/7z/rar), Bloc de notas, Fotos con editor, Paint,
-  Reloj, Reproductor, visor de documentos y PDF, Calculadora, Recortes, grabación de pantalla, Administrador
-  de tareas, Terminal y Tienda.
-- **Programas de Windows**: toca dos veces un `.exe`, `.msi` o `.bat` y se abre en una ventana. La primera vez,
-  Mosaico prepara lo necesario solo, con una barra de progreso.
-- **Linux**: Debian con escritorio, terminal y sus apps en ventanas, como WSL en Windows.
-- **Estado y arreglos en un sitio**: Configuración › Mosaico te dice si todo funciona. Si Android apaga algo,
-  te lo muestra con un botón para arreglarlo.
-- **Actualizaciones automáticas**: se instalan solas al apagar la pantalla, y puedes volver a una versión
-  anterior sin perder tus ajustes.
+## What's included
 
-| Configuración rápida | Programas de Windows | Actualizaciones |
+- **Desktop and taskbar**: Start with search, system tray, notification center, calendar and virtual
+  desktops.
+- **Real windows** for any Android app. Drag them with your finger, snap them to halves and quarters,
+  maximize and minimize them. You can open several windows of the same app and see them all in Task View.
+- **Quick Settings**: Wi‑Fi, Bluetooth, airplane mode, battery saver, night light and per-app volume.
+- **Built-in apps**: File Explorer (tabs, network folders, zip/7z/rar), Notepad, Photos with an editor, Paint,
+  Clock, Media Player, document and PDF viewer, Calculator, Snipping, screen recording, Task Manager,
+  Terminal and Store.
+- **Windows programs**: double-tap an `.exe`, `.msi` or `.bat` file and it opens in a window. The first time,
+  Mosaico sets up everything it needs on its own, with a progress bar.
+- **Linux**: Debian with a desktop, a terminal and its apps in windows, like WSL on Windows.
+- **Status and fixes in one place**: Settings › Mosaico tells you whether everything is working. If Android
+  turns something off, it shows you with a button to fix it.
+- **Automatic updates**: they install on their own when the screen is off, and you can roll back to an
+  earlier version without losing your settings.
+
+| Quick Settings | Windows programs | Updates |
 |---|---|---|
 | ![](capturas/configuracion-rapida.png) | ![](capturas/programas-de-windows.png) | ![](capturas/actualizaciones.png) |
 
-## Precio: prueba gratis y pago único
+## Pricing: free trial and one-time payment
 
-- **14 días de prueba con todo**, sin registrarte y sin tarjeta.
-- **Mosaico Pro: 14,99 €, pago único, IVA incluido.** Una licencia por tableta. Sin suscripción.
-- **Gratis para siempre (modo básico)**: después de la prueba, sin licencia, sigues teniendo el escritorio,
-  la barra de tareas, las apps de Android a pantalla completa, tus archivos y Configuración. Es como Windows
-  sin activar: nada se borra.
-- **La licencia se comprueba sin conexión.** Internet solo hace falta una vez, para comprarla o canjear un
-  código. Después funciona siempre, aunque no tengas red.
+- **14-day trial with everything included**, no sign-up and no card.
+- **Mosaico Pro: €14.99, one-time payment, VAT included.** One license per tablet. No subscription.
+- **Free forever (basic mode)**: after the trial, without a license, you keep the desktop, the taskbar,
+  full-screen Android apps, your files and Settings. Nothing gets deleted.
+- **The license is checked offline.** You only need internet once, to buy it or redeem a code. After that
+  it always works, even with no connection.
 
-Pro añade las ventanas, los escritorios virtuales, el ajuste de ventanas, Linux, los programas de Windows y la
-Tienda. Todo se gestiona en Configuración › Mosaico › Activación.
+Pro adds windows, virtual desktops, window snapping, Linux, Windows programs and the Store. Everything is
+managed in Settings › Mosaico › Activation.
 
-## Privacidad
+## Privacy
 
-- Sin anuncios, sin analítica y sin cuenta.
-- Mosaico no envía nada por su cuenta. Si algo falla, puedes mandar un informe: antes de enviarlo lo lees
-  entero y decides. No lleva tu nombre ni identificadores del dispositivo.
-- La licencia va ligada a un código de la tableta que no contiene datos personales.
+- No ads, no analytics and no account.
+- Mosaico never sends anything on its own. If something goes wrong, you can send a report: you read the
+  whole thing before sending it and you decide. It doesn't include your name or device identifiers.
+- The license is tied to a code for the tablet that contains no personal data.
 
-## Cómo instalarlo
+## How to install
 
-1. En la tableta, descarga **[Mosaico.apk](Mosaico.apk)** o la última versión de [Releases](../../releases).
-2. Ábrelo y, si Android lo pide, permite instalar apps de este origen.
-3. Abre Mosaico y sigue el asistente: con un solo botón deja todos los permisos listos. Solo esa vez
-   necesitas una Wi‑Fi.
-4. Cuando Android pregunte qué pantalla de inicio usar, elige **Mosaico** y «Siempre».
+1. On your tablet, download **[Mosaico.apk](Mosaico.apk)** or the latest version from [Releases](../../releases).
+2. Open it and, if Android asks, allow installing apps from this source.
+3. Open Mosaico and follow the setup wizard: a single button gets all the permissions ready. You only need
+   Wi‑Fi this one time.
+4. When Android asks which home screen to use, choose **Mosaico** and "Always".
 
-**Requisitos:** Android 10 o superior. Recomendado: Android 12 o superior y 6 GB de RAM. Los programas de
-Windows necesitan un procesador ARM de 64 bits, que tienen casi todas las tabletas actuales.
+**Requirements:** Android 10 or later. Recommended: Android 12 or later and 6 GB of RAM. Windows programs
+need a 64-bit ARM processor, which almost every current tablet has.
 
-## En continua actualización
+**Language:** For now, the Mosaico interface is only available in Spanish.
 
-Mosaico sale con versiones nuevas cada pocos días, y la app te avisa sola de cada una
-(Configuración › Actualizaciones). Lo último:
+## Constantly updated
 
-- Licencia Mosaico Pro con 14 días de prueba, que se comprueba sin conexión.
-- Configuración › Mosaico más sencilla: estado arriba con botones para arreglar, y lo técnico en
-  «Opciones avanzadas».
-- Informar de un problema: el informe se lee antes de enviarlo y no lleva analítica.
-- Al abrir una ventana que está en otro escritorio virtual, Mosaico cambia a ese escritorio.
-- Las ventanas siguen funcionando al reiniciar la tableta aunque no haya Wi‑Fi.
+New versions of Mosaico come out every few days, and the app lets you know about each one
+(Settings › Updates). Latest changes:
 
-Lo siguiente:
+- Mosaico Pro license with a 14-day trial, checked offline.
+- Simpler Settings › Mosaico: status at the top with fix buttons, and the technical options under
+  "Advanced options".
+- Report a problem: you read the report before sending it, and there are no analytics.
+- When you open a window that's on another virtual desktop, Mosaico switches to that desktop.
+- Windows keep working after the tablet restarts, even with no Wi‑Fi.
 
-- Instalar programas de Windows con instalador (`setup.exe`) en un toque, con su acceso en Inicio.
-- Mando y teclado en pantalla para juegos, con un perfil para cada juego.
-- Tienda de programas libres de Windows y Linux, que se instalan en un toque.
+Coming next:
 
-## Seguridad
+- One-tap installation of Windows programs that use an installer (`setup.exe`), with a shortcut in Start.
+- On-screen gamepad and keyboard for games, with a profile for each game.
+- A Store of free Windows and Linux programs that install in one tap.
 
-- Todas las versiones van firmadas por Mosaico, y Android rechaza cualquier actualización que no lleve esa
-  firma.
-- Antes de instalar una descarga, el actualizador comprueba que es Mosaico y que lleva su firma.
-- Instala Mosaico solo desde este repositorio o desde la propia app.
+## Security
 
-## Soporte
+- Every version is signed by Mosaico, and Android rejects any update that doesn't carry that signature.
+- Before installing a download, the updater checks that it's Mosaico and that it carries its signature.
+- Only install Mosaico from this repository or from the app itself.
 
-¿Algo no funciona? En Mosaico, abre Configuración › Mosaico › **Informar de un problema**. También puedes
-abrir una incidencia en este repositorio.
+## Support
 
-## Aviso legal
+Something not working? In Mosaico, open Settings › Mosaico › **Report a problem**. You can also open an
+issue in this repository.
 
-© 2026 ezradesign. Todos los derechos reservados. Mosaico es software propietario. Este repositorio solo
-publica el APK compilado, las notas de versión y estas capturas. No se permite copiar, modificar,
-redistribuir ni descompilar la app sin permiso por escrito.
+## Legal notice
 
-Mosaico es un proyecto independiente y **no está afiliado a Microsoft, ni patrocinado ni respaldado por
-ella**. Windows es una marca registrada de Microsoft Corporation. Android es una marca de Google LLC.
+© 2026 ezradesign. All rights reserved. Mosaico is proprietary software. This repository only publishes
+the compiled APK, the release notes and these screenshots. Copying, modifying, redistributing or decompiling
+the app without written permission is not allowed.
 
-## Software de terceros
+Mosaico is an independent project and **is not affiliated with, sponsored by or endorsed by Microsoft**.
+Windows is a registered trademark of Microsoft Corporation. Android is a trademark of Google LLC.
 
-Mosaico incluye estas bibliotecas de código abierto. Los textos completos están en la app, en
-Configuración › Mosaico › Avisos de licencia de terceros.
+## Third-party software
 
-| Componente | Licencia |
+Mosaico includes these open-source libraries. The full license texts are in the app, under
+Settings › Mosaico › Third-party license notices.
+
+| Component | License |
 |---|---|
 | Fluent UI System Icons (Microsoft) | MIT |
 | AndroidHiddenApiBypass (LSPosed) | Apache 2.0 |
 | libadb-android (Muntashir Al-Islam) | Apache 2.0 |
-| SPAKE2 para Android (Muntashir Al-Islam) | LGPL 3.0 |
+| SPAKE2 for Android (Muntashir Al-Islam) | LGPL 3.0 |
 | SMBJ | Apache 2.0 |
-| Apache Commons Compress, IO, Codec y Lang | Apache 2.0 |
-| XZ for Java | Dominio público |
-| junrar | Licencia UnRAR |
+| Apache Commons Compress, IO, Codec and Lang | Apache 2.0 |
+| XZ for Java | Public domain |
+| junrar | UnRAR license |
 | Bouncy Castle | MIT |
-| libVLC para Android (VideoLAN) | LGPL 2.1 o posterior |
-| Biblioteca estándar de Kotlin (JetBrains) | Apache 2.0 |
+| libVLC for Android (VideoLAN) | LGPL 2.1 or later |
+| Kotlin standard library (JetBrains) | Apache 2.0 |
 
-Mosaico **no incluye** estos programas. Si el usuario los pide, los descarga aparte desde sus fuentes
-oficiales, y cada uno se rige por su propia licencia:
+Mosaico **does not include** these programs. If the user asks for them, it downloads them separately from
+their official sources, and each one is governed by its own license:
 
-| Programa | Licencia |
+| Program | License |
 |---|---|
-| Wine y Hangover | LGPL 2.1 |
-| Box64 y FEX | MIT |
-| Mesa y Turnip | MIT |
-| proot y proot-distro | GPL |
-| Debian y sus paquetes | Varias (libres) |
-| Termux y Termux:X11 (opcional) | GPLv3 |
-| Winlator (opcional) | LGPL 2.1 |
+| Wine and Hangover | LGPL 2.1 |
+| Box64 and FEX | MIT |
+| Mesa and Turnip | MIT |
+| proot and proot-distro | GPL |
+| Debian and its packages | Various (free) |
+| Termux and Termux:X11 (optional) | GPLv3 |
+| Winlator (optional) | LGPL 2.1 |
