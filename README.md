@@ -1,5 +1,8 @@
 # Mosaico
 
+> [!WARNING]
+> **Do not install this version (0.3.0-alpha364).** It has a bug in the Recycle Bin of the File Explorer: pressing Ctrl+A and then Delete inside the Recycle Bin can permanently delete the files of the folder you had open before, not the ones in the Bin. If you already have it, do not use the Recycle Bin until the new beta is out. To be told when it is ready, press «Let me know when it’s out» on [mosaicodesktop.app](https://mosaicodesktop.app/en/).
+
 **English** · [Español](README.es.md)
 
 **Turn your Android tablet into a full PC.**
