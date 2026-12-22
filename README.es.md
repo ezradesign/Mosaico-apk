@@ -1,5 +1,8 @@
 # Mosaico
 
+> [!WARNING]
+> **No instales esta versión (0.3.0-alpha364).** Tiene un fallo en la Papelera del Explorador de archivos: pulsar Ctrl+A y luego Supr dentro de la Papelera puede borrar para siempre los archivos de la carpeta que tenías abierta antes, no los de la Papelera. Si ya la tienes, no uses la Papelera hasta que salga la nueva beta. Para que te avisemos cuando esté lista, pulsa «Avísame cuando salga» en [mosaicodesktop.app](https://mosaicodesktop.app/).
+
 [English](README.md) · **Español**
 
 **Convierte tu tableta Android en un PC completo.**
