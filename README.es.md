@@ -49,21 +49,19 @@ Pensado para usarse con los dedos, aunque el teclado y el ratón también funcio
 
 ## Mosaico Engine
 
-**Mosaico Engine (antes, Mosaico Linux)** · Complemento para abrir programas de Linux y Windows.
+El complemento para abrir programas de Linux y Windows.
 
 - **Solo tienes que descargar Mosaico.** Si quieres programas de Linux o de Windows, Mosaico descarga Mosaico Engine
   y puede que Android te pida confirmarlo. Las apps de Android no lo necesitan.
-- **Es el mismo complemento con otro nombre.** Hasta la versión 0.3.0-alpha826 se llamaba «Mosaico Linux». El nombre
-  cambia al actualizar.
-- **Su archivo se sigue llamando `MosaicoLinux.apk`** para que las tabletas que ya tienen Mosaico se sigan
-  actualizando.
+- **Su archivo es [MosaicoEngine.apk](MosaicoEngine.apk)**, por si prefieres instalarlo a mano. `MosaicoLinux.apk` es el
+  mismo archivo con el nombre de antes: sigue ahí un tiempo para que las versiones anteriores de Mosaico se puedan
+  actualizar.
 
 ## Precio: prueba gratis y pago único
 
 - **14 días de prueba con todo**, sin registrarte y sin tarjeta.
-- **Mosaico Pro: 9,99 € para las primeras 500 licencias**, después 14,99 €, y 19,99 € como precio normal. Pago
-  único, IVA incluido y sin suscripción. Cada licencia vale para una tableta y la versión mayor actual. La
-  [página de compra](https://mosaicodesktop.app/comprar/) indica si la venta está abierta.
+- **Mosaico Pro: 9,99 €**, un solo pago por tableta, IVA incluido y sin suscripción. Cada licencia vale para la versión
+  mayor actual. La [página de compra](https://mosaicodesktop.app/comprar/) indica si la venta está abierta.
 - **Gratis para siempre (modo básico)**: después de la prueba, sin licencia, sigues teniendo el escritorio,
   la barra de tareas, las apps de Android a pantalla completa, tus archivos y Configuración. Es como Windows
   sin activar: nada se borra.
@@ -87,6 +85,9 @@ Tienda. Todo se gestiona en Configuración › Mosaico › Activación.
 3. Abre Mosaico y sigue el asistente: con Android 11 o superior, «Activar todo automáticamente» pone
    casi todos los permisos por ti. Para este paso necesitas una Wi‑Fi.
    Después de reiniciar, las ventanas avanzadas vuelven cuando hay una.
+   ¿No tienes Wi‑Fi o prefieres no usarla? Pulsa «Ahora no» en «Ventanas avanzadas» y Mosaico te ofrece ventanas más
+   sencillas, sin Wi‑Fi. Suele hacer falta reiniciar una vez. En Android 10 se encienden desde Configuración › Mosaico,
+   y en Android 12 y 17 no están disponibles.
 4. Cuando Android pregunte qué pantalla de inicio usar, elige **Mosaico** y «Siempre».
 
 **Requisitos:** una tableta con Android 10 o superior. En un teléfono se puede instalar, pero no está
@@ -109,12 +110,10 @@ también puedes desinstalarlo.
 Mosaico sigue cambiando, y la app te avisa de cada versión nueva (Configuración › Actualizaciones).
 Novedades de esta beta:
 
-- Mejoras de seguridad: te recomendamos actualizar.
-- Las ventanas avanzadas vuelven solas después de reiniciar, en cuanto hay una Wi‑Fi, aunque no tenga internet.
-- Mosaico puede pedir a Android que no olvide el permiso de las ventanas avanzadas, que antes quitaba a los 7 días.
-- VSCodium, un editor de código para Linux, está en la Tienda.
-- Los programas de Linux y Windows que abren muchos procesos ya no se cierran por el límite de Android, si las ventanas
-  avanzadas están activas.
+- Ventanas sin Wi‑Fi: si no activas las ventanas avanzadas, Mosaico te ofrece otras más sencillas.
+- En Android 10 y 11, el botón de maximizar funciona también sin las ventanas avanzadas.
+- Gestos con dos dedos en los programas de Windows: clic derecho, mover la página y acercarla.
+- Tocar dos veces abre las carpetas también con el dedo en los programas de Windows.
 
 ## Límites conocidos
 

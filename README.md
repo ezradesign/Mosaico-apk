@@ -49,20 +49,18 @@ Designed for touch first, though a keyboard and mouse work too. No root and no P
 
 ## Mosaico Engine
 
-**Mosaico Engine (formerly Mosaico Linux)** · Add-on for running Linux and Windows programs.
+The add-on for running Linux and Windows programs.
 
 - **You only need to download Mosaico.** If you want Linux or Windows programs, Mosaico downloads Mosaico Engine
   and Android may ask you to confirm. Android apps don't need it.
-- **Same add-on, new name.** Up to version 0.3.0-alpha826 it was called “Mosaico Linux”. The name changes when you
-  update.
-- **Its file is still called `MosaicoLinux.apk`**, so that tablets that already have Mosaico keep updating.
+- **Its file is [MosaicoEngine.apk](MosaicoEngine.apk)**, in case you prefer to install it yourself. `MosaicoLinux.apk` is
+  the same file under its previous name: it stays for a while so that earlier versions of Mosaico can still update.
 
 ## Pricing: free trial and one-time payment
 
 - **14-day trial with everything included**, no sign-up and no card.
-- **Mosaico Pro: €9.99 for the first 500 licences**, then €14.99, and €19.99 as the regular price. One-time
-  payment, VAT included, no subscription. One licence covers one tablet and the current major version. The
-  [purchase page](https://mosaicodesktop.app/en/buy/) shows whether sales are open.
+- **Mosaico Pro: €9.99**, one payment per tablet, VAT included, no subscription. Each licence covers the current major
+  version. The [purchase page](https://mosaicodesktop.app/en/buy/) shows whether sales are open.
 - **Free forever (basic mode)**: after the trial, without a licence, you keep the desktop, the taskbar,
   full-screen Android apps, your files and Settings. Nothing gets deleted.
 - **The licence is checked offline.** You only need internet once, to buy it or redeem a code. After that
@@ -85,6 +83,9 @@ managed in Settings › Mosaico › Activation.
 3. Open Mosaico and follow the setup wizard: on Android 11 or later, “Turn everything on automatically”
    sets up most of the permissions for you. You need Wi‑Fi for this step.
    After a restart, advanced windows come back when there's a Wi‑Fi network.
+   No Wi‑Fi, or prefer not to use it? Tap “Not now” in “Advanced windows” and Mosaico offers you simpler windows,
+   without Wi‑Fi. You usually need to restart once. On Android 10 you turn them on in Settings › Mosaico, and they
+   aren't available on Android 12 and 17.
 4. When Android asks which home screen to use, choose **Mosaico** and "Always".
 
 **Requirements:** a tablet with Android 10 or later. It can be installed on a phone, but it isn't designed for one.
@@ -107,12 +108,10 @@ there.
 Mosaico is still changing, and the app lets you know about each new version (Settings › Updates).
 What’s new in this beta:
 
-- Security improvements: we recommend updating.
-- Advanced windows come back on their own after a restart, as soon as there's a Wi‑Fi network, even one without internet.
-- Mosaico can ask Android not to forget the permission for advanced windows, which it used to remove after 7 days.
-- VSCodium, a code editor for Linux, is in the Store.
-- Linux and Windows programs that start many processes are no longer closed by Android's limit, if advanced windows
-  are on.
+- Windows without Wi‑Fi: if you don't turn on advanced windows, Mosaico offers you simpler ones.
+- On Android 10 and 11, the maximize button also works without advanced windows.
+- Two-finger gestures in Windows programs: right-click, scroll and zoom.
+- Double-tapping opens folders with your finger too in Windows programs.
 
 ## Known limits
 
