@@ -1,0 +1,5 @@
+Compilado desde 987cdb2
+versionCode=872
+versionName=0.3.0-alpha876
+canal=beta
+novedades=alpha876: Security, and advanced windows return after a restart · Seguridad, y las ventanas avanzadas vuelven al reiniciar
