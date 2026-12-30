@@ -1,5 +1,4 @@
-Compilado desde e9774f2
-versionCode=888
-versionName=0.3.0-alpha892
+Compilado desde 069bd0f
+versionCode=925
+versionName=0.3.0-alpha929
 canal=beta
-novedades=alpha892: Windows programs open sooner, two-finger gestures · Programas de Windows más rápidos y gestos con dos dedos
