@@ -4,10 +4,14 @@
 
 **Turn your Android tablet into a full PC.**
 
+**[Download for Android](../../releases)** · [Website](https://mosaicodesktop.app/en/) · [Report a problem](../../issues)
+
 [![Latest version](https://img.shields.io/github/v/release/ezradesign/Mosaico-apk?include_prereleases&label=version)](../../releases)
 ![Android 10 or later](https://img.shields.io/badge/Android-10%2B-3DDC84)
 ![No ads, no tracking](https://img.shields.io/badge/no%20ads-no%20tracking-0F5FC4)
 ![Works offline](https://img.shields.io/badge/works-offline-555)
+
+![GIMP, LibreOffice Writer and the File Explorer open in windows on the Mosaico desktop](capturas/en/escritorio.webp)
 
 Mosaico is a PC-style desktop environment that runs on top of Android, without replacing it.
 You get a desktop, a taskbar, a Start menu and real windows that you can move, snap and maximize.
@@ -16,8 +20,6 @@ It comes with a File Explorer, a Task Manager, Settings and many built-in apps. 
 same taskbar.
 
 Designed for touch first, though a keyboard and mouse work too. No root and no PC needed.
-
-![GIMP, LibreOffice Writer and the File Explorer open in windows on the Mosaico desktop](capturas/en/escritorio.webp)
 
 ## What's included
 
@@ -108,10 +110,10 @@ there.
 Mosaico is still changing, and the app lets you know about each new version (Settings › Updates).
 What’s new in this beta:
 
-- Windows without Wi‑Fi: if you don't turn on advanced windows, Mosaico offers you simpler ones.
-- On Android 10 and 11, the maximize button also works without advanced windows.
-- Two-finger gestures in Windows programs: right-click, scroll and zoom.
-- Double-tapping opens folders with your finger too in Windows programs.
+- Programs open sooner: on our test tablet, Notepad++ goes from 11 to 6.5 seconds, and 7-Zip from 7.6 to 3.8.
+- One-button setup: you only accept the permissions Android asks for, and Mosaico gets the rest ready.
+- Six more programs in the Store: ONLYOFFICE, TeXstudio, Subtitle Composer, DBeaver, NAPS2 and Manuskript.
+- Accents with a physical keyboard in Linux and Windows programs.
 
 ## Known limits
 
@@ -133,6 +135,8 @@ What’s new in this beta:
 
 Something not working? In Mosaico, open Settings › Mosaico › **Report a problem**. You can also open an
 issue in this repository.
+
+If Mosaico is useful to you, a star on this page helps other people find it.
 
 ## Legal notice
 
