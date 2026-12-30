@@ -2,3 +2,4 @@ Compilado desde 069bd0f
 versionCode=925
 versionName=0.3.0-alpha929
 canal=beta
+novedades=alpha929: programs open in almost half the time, six new ones in the Store · Los programas abren antes y hay seis nuevos en la Tienda
