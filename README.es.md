@@ -4,10 +4,14 @@
 
 **Convierte tu tableta Android en un PC completo.**
 
+**[Descargar para Android](../../releases)** · [Web](https://mosaicodesktop.app/) · [Avisar de un fallo](../../issues)
+
 [![Última versión](https://img.shields.io/github/v/release/ezradesign/Mosaico-apk?include_prereleases&label=versi%C3%B3n)](../../releases)
 ![Android 10 o superior](https://img.shields.io/badge/Android-10%2B-3DDC84)
 ![Sin anuncios ni rastreo](https://img.shields.io/badge/sin%20anuncios-ni%20rastreo-0F5FC4)
 ![Funciona sin conexión](https://img.shields.io/badge/funciona-sin%20conexi%C3%B3n-555)
+
+![GIMP, LibreOffice Writer y el Explorador abiertos en ventanas en el escritorio de Mosaico](capturas/es/escritorio.webp)
 
 Mosaico es un entorno de escritorio como el de un PC que funciona encima de Android, sin sustituirlo.
 Tienes escritorio, barra de tareas, menú Inicio y ventanas de verdad, que se mueven, se acoplan y se maximizan.
@@ -16,8 +20,6 @@ Android**, las **apps de Linux** y los **programas de Windows (.exe)** se abren 
 y en la misma barra de tareas.
 
 Pensado para usarse con los dedos, aunque el teclado y el ratón también funcionan. No hace falta root ni un PC.
-
-![GIMP, LibreOffice Writer y el Explorador abiertos en ventanas en el escritorio de Mosaico](capturas/es/escritorio.webp)
 
 ## Qué incluye
 
@@ -110,10 +112,10 @@ también puedes desinstalarlo.
 Mosaico sigue cambiando, y la app te avisa de cada versión nueva (Configuración › Actualizaciones).
 Novedades de esta beta:
 
-- Ventanas sin Wi‑Fi: si no activas las ventanas avanzadas, Mosaico te ofrece otras más sencillas.
-- En Android 10 y 11, el botón de maximizar funciona también sin las ventanas avanzadas.
-- Gestos con dos dedos en los programas de Windows: clic derecho, mover la página y acercarla.
-- Tocar dos veces abre las carpetas también con el dedo en los programas de Windows.
+- Los programas abren antes: en nuestra tableta de pruebas, Notepad++ pasa de 11 a 6,5 segundos, y 7-Zip, de 7,6 a 3,8.
+- Instalación con un solo botón: tú solo aceptas los permisos que pide Android y Mosaico prepara lo demás.
+- Seis programas más en la Tienda: ONLYOFFICE, TeXstudio, Subtitle Composer, DBeaver, NAPS2 y Manuskript.
+- Tildes con teclado físico en los programas de Linux y Windows.
 
 ## Límites conocidos
 
@@ -136,6 +138,8 @@ Novedades de esta beta:
 
 ¿Algo no funciona? En Mosaico, abre Configuración › Mosaico › **Informar de un problema**. También puedes
 abrir una incidencia en este repositorio.
+
+Si Mosaico te sirve, una estrella en esta página ayuda a que otras personas lo encuentren.
 
 ## Aviso legal
 
