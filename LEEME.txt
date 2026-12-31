@@ -2,3 +2,4 @@ Compilado desde f490c12
 versionCode=950
 versionName=0.6-beta
 canal=beta
+novedades=0.6 beta: Mosaico is now one single app, and setup never loses its place · Mosaico es ya una sola app y la instalación no se queda a medias

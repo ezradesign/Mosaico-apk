@@ -51,13 +51,15 @@ Pensado para usarse con los dedos, aunque el teclado y el ratón también funcio
 
 ## Mosaico Engine
 
-El complemento para abrir programas de Linux y Windows.
+La parte de Mosaico que abre programas de Linux y Windows.
 
-- **Solo tienes que descargar Mosaico.** Si quieres programas de Linux o de Windows, Mosaico descarga Mosaico Engine
-  y puede que Android te pida confirmarlo. Las apps de Android no lo necesitan.
-- **Su archivo es [MosaicoEngine.apk](MosaicoEngine.apk)**, por si prefieres instalarlo a mano. `MosaicoLinux.apk` es el
-  mismo archivo con el nombre de antes: sigue ahí un tiempo para que las versiones anteriores de Mosaico se puedan
-  actualizar.
+- **Solo tienes que descargar Mosaico.** Cuando preparas esos programas, Mosaico instala Mosaico Engine y puede que
+  Android te pida confirmarlo. Las apps de Android no lo necesitan.
+- **Se apoya en proyectos libres de otras personas**, como Debian, Wine, Hangover, Box64, FEX y PRoot. Están en la
+  [lista de abajo](#software-de-terceros), con sus licencias.
+- **`MosaicoEngine.apk`: no hace falta descargarlo, Mosaico lo instala solo.** Está en este repositorio para que
+  Mosaico lo encuentre, y solo te servirá si actualizas una tableta sin internet. `MosaicoLinux.apk` es el mismo archivo
+  con su nombre de antes, para las versiones anteriores.
 
 ## Precio: prueba gratis y pago único
 
@@ -112,10 +114,10 @@ también puedes desinstalarlo.
 Mosaico sigue cambiando, y la app te avisa de cada versión nueva (Configuración › Actualizaciones).
 Novedades de esta beta:
 
-- Los programas abren antes: en nuestra tableta de pruebas, Notepad++ pasa de 11 a 6,5 segundos, y 7-Zip, de 7,6 a 3,8.
-- Instalación con un solo botón: tú solo aceptas los permisos que pide Android y Mosaico prepara lo demás.
-- Seis programas más en la Tienda: ONLYOFFICE, TeXstudio, Subtitle Composer, DBeaver, NAPS2 y Manuskript.
-- Tildes con teclado físico en los programas de Linux y Windows.
+- Una sola app: Mosaico Engine ya no sale con su propio icono.
+- Joystick más suave en los juegos, y mando de Xbox para los que lo admiten.
+- El botón derecho y la rueda del ratón funcionan como deben en los programas de Linux y Windows.
+- La instalación sigue donde estaba si la dejas a medias.
 
 ## Límites conocidos
 
@@ -138,6 +140,8 @@ Novedades de esta beta:
 
 ¿Algo no funciona? En Mosaico, abre Configuración › Mosaico › **Informar de un problema**. También puedes
 abrir una incidencia en este repositorio.
+
+¿Dudas, ideas o quieres contar cómo va Mosaico en tu tableta? Pásate por [Discussions](../../discussions).
 
 Si Mosaico te sirve, una estrella en esta página ayuda a que otras personas lo encuentren.
 
@@ -172,8 +176,8 @@ Configuración › Mosaico › Avisos de licencia de terceros.
 | libVLC para Android (VideoLAN) | LGPL 2.1 o posterior |
 | Biblioteca estándar de Kotlin (JetBrains) | Apache 2.0 |
 
-Mosaico **no incluye** estos programas. Si el usuario los pide, los descarga aparte desde sus fuentes
-oficiales, y cada uno se rige por su propia licencia:
+Mosaico **no incluye** estos programas, que son de sus autores. Los descarga aparte, de donde ellos los publican, al
+preparar Linux y Windows o cuando los pides. Cada uno se rige por su propia licencia:
 
 | Programa | Licencia |
 |---|---|

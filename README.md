@@ -51,12 +51,15 @@ Designed for touch first, though a keyboard and mouse work too. No root and no P
 
 ## Mosaico Engine
 
-The add-on for running Linux and Windows programs.
+The part of Mosaico that runs Linux and Windows programs.
 
-- **You only need to download Mosaico.** If you want Linux or Windows programs, Mosaico downloads Mosaico Engine
-  and Android may ask you to confirm. Android apps don't need it.
-- **Its file is [MosaicoEngine.apk](MosaicoEngine.apk)**, in case you prefer to install it yourself. `MosaicoLinux.apk` is
-  the same file under its previous name: it stays for a while so that earlier versions of Mosaico can still update.
+- **You only need to download Mosaico.** When you set up those programs, Mosaico installs Mosaico Engine, and Android
+  may ask you to confirm. Android apps don't need it.
+- **It builds on free projects by other people**, such as Debian, Wine, Hangover, Box64, FEX and PRoot. They are in the
+  [list below](#third-party-software), with their licences.
+- **`MosaicoEngine.apk`: no need to download it, Mosaico installs it.** It is in this repository so that Mosaico can
+  find it, and you only need it to update a tablet with no internet. `MosaicoLinux.apk` is the same file under its
+  previous name, for earlier versions.
 
 ## Pricing: free trial and one-time payment
 
@@ -110,10 +113,10 @@ there.
 Mosaico is still changing, and the app lets you know about each new version (Settings › Updates).
 What’s new in this beta:
 
-- Programs open sooner: on our test tablet, Notepad++ goes from 11 to 6.5 seconds, and 7-Zip from 7.6 to 3.8.
-- One-button setup: you only accept the permissions Android asks for, and Mosaico gets the rest ready.
-- Six more programs in the Store: ONLYOFFICE, TeXstudio, Subtitle Composer, DBeaver, NAPS2 and Manuskript.
-- Accents with a physical keyboard in Linux and Windows programs.
+- A single app: Mosaico Engine no longer has its own icon.
+- A smoother joystick in games, and an Xbox gamepad for those that support it.
+- The right button and the wheel of a mouse work as they should in Linux and Windows programs.
+- Setup carries on where it was if you leave it unfinished.
 
 ## Known limits
 
@@ -135,6 +138,8 @@ What’s new in this beta:
 
 Something not working? In Mosaico, open Settings › Mosaico › **Report a problem**. You can also open an
 issue in this repository.
+
+Questions, ideas, or want to tell others how Mosaico runs on your tablet? Join the [Discussions](../../discussions).
 
 If Mosaico is useful to you, a star on this page helps other people find it.
 
@@ -169,8 +174,8 @@ Settings › Mosaico › Third-party licence notices.
 | libVLC for Android (VideoLAN) | LGPL 2.1 or later |
 | Kotlin standard library (JetBrains) | Apache 2.0 |
 
-Mosaico **does not include** these programs. If the user asks for them, it downloads them separately from
-their official sources, and each one is governed by its own licence:
+Mosaico **does not include** these programs, which belong to their authors. It downloads them separately, from where
+they are published, when it sets up Linux and Windows or when you ask for them. Each one has its own licence:
 
 | Program | Licence |
 |---|---|
